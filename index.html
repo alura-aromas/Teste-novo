@@ -139,6 +139,19 @@ aside.open{transform:none}
 .eu{border-left:2px solid var(--gold);padding-left:12px;font-family:var(--serif);font-size:19px;line-height:1.3}
 .res{text-align:center;color:var(--olive);font-family:var(--serif);font-size:20px;min-height:1.5em;margin:-10px 0 22px;padding:0 10px}
 .res b{font-weight:600}
+.pills{display:flex;flex-wrap:wrap;gap:6px 0;justify-content:center;margin-top:30px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--olive)}
+.pills span+span:before{content:"·";margin:0 14px;color:var(--gold)}
+.dif{padding:72px 0;background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.pil{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px}
+.pil div{text-align:center;font-size:15px;color:var(--mut)}
+.pil svg{width:46px;height:46px;padding:10px;border:1px solid var(--line);border-radius:50%;fill:none;stroke:var(--olive);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;margin:0 auto 12px;display:block}
+.pil b{display:block;font-family:var(--serif);font-size:26px;font-weight:500;color:var(--ink);margin-bottom:4px}
+.comp{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;max-width:780px;margin:44px auto 0}
+.comp div{background:var(--bg);border:1px solid var(--line);border-radius:var(--r);padding:24px 26px}
+.comp h3{font-size:26px;margin-bottom:10px}
+.comp ul{list-style:none;padding:0;display:grid;gap:7px;font-size:15px}
+.comp li:before{content:"✓";color:var(--gold);margin-right:10px;font-weight:500}
+.cmp{font-size:12.5px;color:var(--mut);margin-top:2px}
 .b2b{padding:72px 0}
 .lead{max-width:620px;color:var(--mut);margin-bottom:20px}
 .seg{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
@@ -161,6 +174,7 @@ aside.open{transform:none}
 <h1>Seu tempo também<br><em>merece um lugar.</em></h1>
 <p>Alguns minutos podem pertencer só a você. Criamos aromas para marcar uma pausa e transformar um instante comum em um pequeno ritual.</p>
 <a class="btn" href="#catalogo">Escolher meu aroma</a><a class="btn ghost" href="#presentes">Ver presentes</a>
+<div class="pills"><span>Artesanal</span><span>Biodegradável</span><span>Vegano</span><span>Sustentável</span><span>Feito no Brasil</span></div>
 </div></section>
 
 <section class="shop" id="catalogo"><div class="wrap">
@@ -175,10 +189,26 @@ aside.open{transform:none}
 <div class="grid" id="grid"></div>
 </div></section>
 
+<section class="dif" id="diferencial"><div class="wrap">
+<div class="eyebrow" style="text-align:center">Nosso diferencial</div>
+<h2 class="h2c" style="margin-bottom:12px">Feito à mão, pensado para o planeta.</h2>
+<p class="sub" style="max-width:560px;margin:0 auto 36px">Somos uma marca artesanal e escolhemos cada detalhe pensando em você e no meio ambiente.</p>
+<div class="pil">
+<div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c1 3 5 5 5 10a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-5 1-9z"/></svg><b>Artesanal</b>Cada vela e cada home spray é feito de forma artesanal, com cuidado em cada detalhe.</div>
+<div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c0-9 5-14 14-14 0 9-5 14-14 14zM5 19l8-8"/></svg><b>Biodegradável</b>A base dos nossos home sprays é biodegradável, assim como a proteção colmeia das embalagens.</div>
+<div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21v-8M12 13c0-4-3-6-7-6 0 4 3 6 7 6zM12 15c0-3 2-5 6-5 0 3-2 5-6 5z"/></svg><b>Vegano</b>Produtos veganos e não testados em animais. Nossas velas são feitas com cera de coco 100% vegetal.</div>
+<div><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><b>Sustentável</b>Produção sustentável, sem parafina e sem petrolatos, com refil para reaproveitar o pote.</div>
+</div>
+<div class="comp">
+<div><h3>Nas nossas velas</h3><ul><li>Cera de coco 100% vegetal</li><li>Essências lipossolúveis</li><li>Pavio de algodão</li><li>Sem parafina</li><li>Sem petrolatos</li></ul></div>
+<div><h3>Em toda a Alura</h3><ul><li>Vegano e não testado em animais</li><li>Hipoalergênico</li><li>Ingredientes naturais</li><li>Home sprays com base biodegradável</li><li>Produção sustentável</li><li>Feito no Brasil</li></ul></div>
+</div>
+</div></section>
+
 <section class="band" id="refil"><div class="wrap">
 <div class="eyebrow">Refil</div>
 <h2>O que fica é a experiência.<br>Não o descarte.</h2>
-<p>Nossas velas são feitas com cera vegetal. Quando o aroma termina, você não precisa comprar um pote novo: é só pedir o refil e usar no seu próprio pote. Sai mais barato e o ritual continua.</p>
+<p>Nossas velas são feitas com cera de coco 100% vegetal. Quando o aroma termina, você não precisa comprar um pote novo: é só pedir o refil e usar no seu próprio pote. Sai mais barato e o ritual continua.</p>
 <div class="steps"><div><b>01 · Use</b>Viva o aroma até o fim do seu ritual.</div><div><b>02 · Guarde</b>Não descarte o pote. Ele continua sendo seu.</div><div><b>03 · Peça o refil</b>Escolha o aroma e peça só o refil pelo WhatsApp.</div><div><b>04 · Reabasteça</b>Receba o refil e use no seu pote, pagando menos.</div></div>
 <a class="btn" data-wa="Olá! Vi no catálogo da Alura que posso comprar só o refil e usar no meu próprio pote. Quero saber como funciona." href="#">Quero pedir um refil</a>
 </div></section>
@@ -226,7 +256,7 @@ aside.open{transform:none}
 <div class="seg"><span>Presentes</span><span>Decoração</span><span>Perfumaria</span><span>Bem-estar</span></div>
 <div class="b2g">
 <div><b>Seleção sob medida</b>Escolhemos juntos os aromas que combinam com o seu público e com o estilo da sua loja.</div>
-<div><b>Coleção completa</b>Velas Atmos (150 g), velas clássicas (100 g) em cera vegetal e home sprays (250 ml), todos artesanais.</div>
+<div><b>Coleção completa</b>Velas Atmos (150 g) e clássicas (100 g) em cera de coco 100% vegetal, e home sprays (250 ml) com base biodegradável. Tudo artesanal.</div>
 <div><b>Condições e reposição</b>Conversamos sobre condições para revenda e combinamos a reposição conforme o giro da sua loja.</div>
 <div><b>Pronto para presentear</b>Sacolas com tag da marca e proteção colmeia biodegradável ajudam a vender e a entregar com cuidado.</div>
 </div>
@@ -257,7 +287,7 @@ const base=[
 {id:'caramelatto',n:'CARAMELATTO',l:'classica',t:'Vela clássica',s:'100 g',p:49.9,notes:'Chocolate · Café · Baunilha black',lb:'café demorado · pequenos prazeres',tg:'Intenso e envolvente. Doce, mas nem tanto.',d:'Chocolate, café e baunilha black. Intenso e envolvente, doce mas nem tanto: lembra pequenos prazeres, cafés demorados e momentos aconchegantes.',eu:'valoriza pequenos prazeres, cafés demorados e momentos aconchegantes.',q:'Café no fim da tarde, caramelo derretendo. Aconchego em estado puro.',i:'legado-8.jpg',m:['pausa','casa']},
 {id:'gaia',n:'GAIA',l:'classica',t:'Vela clássica',s:'100 g',p:49.9,notes:'Bergamota · Capim-limão · Alecrim · Musgo',lb:'mato · floresta · equilíbrio',tg:'Fresca e herbal, com cheiro de natureza.',d:'Fresco e herbal, com bergamota, capim-limão, alecrim e musgo. Transmite natureza, cheiro de mato e de floresta, equilíbrio e renovação.',eu:'precisa de natureza, cheiro de mato e floresta, equilíbrio e renovação.',q:'Entre raízes profundas e novos brotos, a vida encontra equilíbrio. Respire renovação.',i:'legado-9.jpg',m:['natureza','energia']}
 ];
-const sp=base.filter(x=>x.l=='atmos').map(x=>({...x,id:'spray-'+x.n.toLowerCase(),l:'spray',t:'Home spray',s:'250 ml',p:55.9,i:'atmos-'+x.n.toLowerCase()+'.webp',d:'Em home spray de 250 ml, para perfumar o ambiente na hora. '+x.d}));
+const sp=base.filter(x=>x.l=='atmos').map(x=>({...x,id:'spray-'+x.n.toLowerCase(),l:'spray',t:'Home spray',s:'250 ml',p:55.9,i:'atmos-'+x.n.toLowerCase()+'.webp',d:'Em home spray de 250 ml, com base biodegradável, para perfumar o ambiente na hora. '+x.d}));
 const P=[...base,...sp];
 const $=s=>document.querySelector(s),brl=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
 const by=id=>P.find(x=>x.id==id);
@@ -278,7 +308,7 @@ $('#tot').textContent=brl(tot);const s=$('#send');s.classList.toggle('off',!ids.
 function add(id,btn){cart[id]=(cart[id]||0)+1;save();if(btn&&btn.classList.contains('add')){btn.textContent='Adicionado ✓';btn.classList.add('ok');setTimeout(()=>{btn.textContent='Adicionar';btn.classList.remove('ok')},1200)}}
 function bag(o){$('#bag').classList.toggle('open',o);$('#ov').classList.toggle('on',o)}
 function open_(id){const p=by(id);if(!p)return;const sib=P.filter(x=>x.l==p.l),k=sib.indexOf(p),nx=sib[(k+1)%sib.length];
-const d=$('#dlg');d.innerHTML=`<button class="x" data-x aria-label="Fechar">×</button><div class="dm"><div class="ph">${img(p,p.n)}</div><div class="di"><div class="eyebrow">${p.t}</div><h2>${p.n}</h2><div class="notes">${p.notes}</div><p>${p.d}</p><div class="eyebrow" style="margin-top:4px">Combina com quem</div><p class="eu">${p.eu}</p><q>“${p.q}”</q><div class="buy"><div class="price">${p.p?brl(p.p):'Consultar'}<small>${p.s}${p.l!='spray'?' · cera vegetal':''}</small></div><button class="add" data-a="${p.id}">Adicionar à sacola</button></div><div class="nav2"><button data-x>← Voltar ao catálogo</button><button data-o="${nx.id}">Próximo: ${nx.n} →</button></div></div></div>`;
+const d=$('#dlg');d.innerHTML=`<button class="x" data-x aria-label="Fechar">×</button><div class="dm"><div class="ph">${img(p,p.n)}</div><div class="di"><div class="eyebrow">${p.t}</div><h2>${p.n}</h2><div class="notes">${p.notes}</div><p>${p.d}</p><div class="eyebrow" style="margin-top:4px">Combina com quem</div><p class="eu">${p.eu}</p><q>“${p.q}”</q><div class="buy"><div class="price">${p.p?brl(p.p):'Consultar'}<small>${p.s}${p.l=='spray'?' · base biodegradável':' · cera de coco 100% vegetal'}</small></div><button class="add" data-a="${p.id}">Adicionar à sacola</button></div><p class="cmp">${p.l=='spray'?'Base biodegradável · vegano · não testado em animais':'Cera de coco 100% vegetal · essências lipossolúveis · pavio de algodão · sem parafina'}</p><div class="nav2"><button data-x>← Voltar ao catálogo</button><button data-o="${nx.id}">Próximo: ${nx.n} →</button></div></div></div>`;
 if(!d.open)d.showModal();history.replaceState(null,'','#'+id)}
 document.addEventListener('click',e=>{const t=e.target.closest('[data-o],[data-a],[data-d],[data-x],[data-wa]');if(!t)return;
 if(t.dataset.wa){e.preventDefault();open(wa(t.dataset.wa),'_blank')}
